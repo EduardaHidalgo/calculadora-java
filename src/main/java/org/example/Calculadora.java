@@ -20,4 +20,7 @@ public class Calculadora {
         }
         return a / b;
     }
+    public double potencia(double a, double b) {
+        return Math.pow(a, b);
+    }
 }
